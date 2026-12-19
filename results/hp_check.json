@@ -1,0 +1,22 @@
+{
+  "dps": 60,
+  "points": [
+    "1/10",
+    "1/7",
+    "1/5",
+    "1/4"
+  ],
+  "max_err_series": "1.1668154e-61",
+  "max_err_koszul_inv": "7.7787691e-62",
+  "max_err_pbw_factor": "5.8340768e-62",
+  "max_err_multiplicity": "7.7787691e-62",
+  "fubini_taylor_match": [
+    1,
+    3,
+    13,
+    75,
+    541,
+    4683
+  ],
+  "status": "PASS"
+}

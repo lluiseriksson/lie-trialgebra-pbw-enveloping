@@ -1,0 +1,38 @@
+'TriLiePBW.TriLie.lie_skew' does not depend on any axioms
+'TriLiePBW.TriLie.rightKer_contains_diff' does not depend on any axioms
+'TriLiePBW.TriLie.rightKer_lie_right' does not depend on any axioms
+'TriLiePBW.TriLie.rightKer_lie_left' does not depend on any axioms
+'TriLiePBW.TriLie.derivation_of_leib_right' does not depend on any axioms
+'TriLiePBW.TriLie.derivation_commutator' does not depend on any axioms
+'TriLiePBW.TriLie.derivation_zero_on_rightKer' does not depend on any axioms
+'TriLiePBW.TriAss.dashv_perp_eq' does not depend on any axioms
+'TriLiePBW.TriAss.dashv_vdash_eq' does not depend on any axioms
+'TriLiePBW.TriAss.perp_vdash_eq' does not depend on any axioms
+'TriLiePBW.TriAss.dashv_vdash_eq_left' does not depend on any axioms
+'TriLiePBW.TriAss.right_action_lie' does not depend on any axioms
+'TriLiePBW.TriAss.left_action_lie' does not depend on any axioms
+'TriLiePBW.TriAss.right_action_vanishes_diff' does not depend on any axioms
+'TriLiePBW.TriAss.left_action_vanishes_diff' does not depend on any axioms
+'TriLiePBW.TriAss.deriv_product_identity' does not depend on any axioms
+'TriLiePBW.TriAss.toTriLie' does not depend on any axioms
+'TriLiePBW.EnvData.toTriAss' does not depend on any axioms
+'TriLiePBW.EnvData.iota_injective' does not depend on any axioms
+'TriLiePBW.EnvData.iota_leib_eq_of_odot_rule' does not depend on any axioms
+'TriLiePBW.EnvData.univMap_preserves_triAss' does not depend on any axioms
+'TriLiePBW.EnvData.univMap_unique' does not depend on any axioms
+'TriLiePBW.l3_lie_self' depends on axioms: [propext]
+'TriLiePBW.l3_jacobi' depends on axioms: [propext, Quot.sound]
+'TriLiePBW.l3_leib_right' depends on axioms: [propext, Quot.sound]
+'TriLiePBW.l3_mix1' depends on axioms: [propext]
+'TriLiePBW.l3_mix2' depends on axioms: [propext, Quot.sound]
+'TriLiePBW.l3_nondegenerate_witness' does not depend on any axioms
+'TriLiePBW.dim_ratio_exact' depends on axioms: [propext, Quot.sound]
+'TriLiePBW.dimTriLie_table' does not depend on any axioms
+'TriLiePBW.dimTriAss_table' does not depend on any axioms
+'TriLiePBW.fubini_table' does not depend on any axioms
+'TriLiePBW.l4_lie_self' depends on axioms: [propext]
+'TriLiePBW.l4_jacobi' depends on axioms: [propext, Quot.sound]
+'TriLiePBW.l4_leib_right' depends on axioms: [propext, Quot.sound]
+'TriLiePBW.l4_mix1' depends on axioms: [propext]
+'TriLiePBW.l4_mix2' depends on axioms: [propext, Quot.sound]
+'TriLiePBW.l4_char2_witness' does not depend on any axioms

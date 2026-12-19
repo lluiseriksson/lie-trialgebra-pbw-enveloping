@@ -1,0 +1,197 @@
+{
+  "triass_11_axioms": {
+    "triass_axiom_checks": 704,
+    "status": "PASS"
+  },
+  "free_trilie_dims": {
+    "n=1": {
+      "expected": 1,
+      "canon_basis": 1,
+      "free_dim_Q": 1,
+      "rank_TriAss_Q": 1,
+      "s_identity_dim_Q": 0,
+      "mod_p": {
+        "2": {
+          "free_dim": 1,
+          "rank_TriAss": 1
+        },
+        "3": {
+          "free_dim": 1,
+          "rank_TriAss": 1
+        },
+        "5": {
+          "free_dim": 1,
+          "rank_TriAss": 1
+        },
+        "7": {
+          "free_dim": 1,
+          "rank_TriAss": 1
+        },
+        "11": {
+          "free_dim": 1,
+          "rank_TriAss": 1
+        },
+        "1000003": {
+          "free_dim": 1,
+          "rank_TriAss": 1
+        }
+      }
+    },
+    "n=2": {
+      "expected": 3,
+      "canon_basis": 3,
+      "free_dim_Q": 3,
+      "rank_TriAss_Q": 3,
+      "s_identity_dim_Q": 0,
+      "mod_p": {
+        "2": {
+          "free_dim": 3,
+          "rank_TriAss": 3
+        },
+        "3": {
+          "free_dim": 3,
+          "rank_TriAss": 3
+        },
+        "5": {
+          "free_dim": 3,
+          "rank_TriAss": 3
+        },
+        "7": {
+          "free_dim": 3,
+          "rank_TriAss": 3
+        },
+        "11": {
+          "free_dim": 3,
+          "rank_TriAss": 3
+        },
+        "1000003": {
+          "free_dim": 3,
+          "rank_TriAss": 3
+        }
+      }
+    },
+    "n=3": {
+      "expected": 14,
+      "canon_basis": 27,
+      "relations": 24,
+      "free_dim_Q": 14,
+      "rank_TriAss_Q": 14,
+      "s_identity_dim_Q": 0,
+      "mod_p": {
+        "2": {
+          "free_dim": 14,
+          "rank_TriAss": 14
+        },
+        "3": {
+          "free_dim": 14,
+          "rank_TriAss": 14
+        },
+        "5": {
+          "free_dim": 14,
+          "rank_TriAss": 14
+        },
+        "7": {
+          "free_dim": 14,
+          "rank_TriAss": 14
+        },
+        "11": {
+          "free_dim": 14,
+          "rank_TriAss": 14
+        },
+        "1000003": {
+          "free_dim": 14,
+          "rank_TriAss": 14
+        }
+      }
+    },
+    "n=4": {
+      "expected": 90,
+      "canon_basis": 405,
+      "relations": 816,
+      "free_dim_Q": 90,
+      "rank_TriAss_Q": 90,
+      "s_identity_dim_Q": 0,
+      "mod_p": {
+        "2": {
+          "free_dim": 90,
+          "rank_TriAss": 90
+        },
+        "3": {
+          "free_dim": 90,
+          "rank_TriAss": 90
+        },
+        "5": {
+          "free_dim": 90,
+          "rank_TriAss": 90
+        },
+        "7": {
+          "free_dim": 90,
+          "rank_TriAss": 90
+        },
+        "11": {
+          "free_dim": 90,
+          "rank_TriAss": 90
+        },
+        "1000003": {
+          "free_dim": 90,
+          "rank_TriAss": 90
+        }
+      }
+    }
+  },
+  "witnesses_and_pbw": {
+    "L3_valid_mods": [
+      "Z",
+      2,
+      3,
+      5,
+      7
+    ],
+    "L4_valid_mods": [
+      "Z",
+      2,
+      3,
+      5,
+      7
+    ],
+    "U_L3_derivation_comm_checks": 19,
+    "U_L3_pbw_axiom_checks": 1540,
+    "status": "PASS"
+  },
+  "generating_functions": {
+    "max_n": 12,
+    "dim_TriLie": [
+      1,
+      3,
+      14,
+      90,
+      744,
+      7560,
+      91440,
+      1285200
+    ],
+    "dim_TriAss": [
+      1,
+      6,
+      42,
+      360,
+      3720,
+      45360,
+      640080,
+      10281600
+    ],
+    "dim_ComTriDend_Fubini": [
+      1,
+      3,
+      13,
+      75,
+      541,
+      4683,
+      47293,
+      545835
+    ],
+    "koszul_inversion_verified": true,
+    "multiplicity_series_verified": true,
+    "status": "PASS"
+  }
+}
