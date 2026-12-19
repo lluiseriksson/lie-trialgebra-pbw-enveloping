@@ -12,7 +12,7 @@ isomorphism:
 $$U_{\mathbf{TriAss}}(L) \cong U(\mathfrak{g})^+ \otimes_{\mathbb{F}} U(\overline{\mathfrak{g}}).$$
 
 Corollaries:
-- Injectivity of the unit map $\eta_L : L \hookrightarrow U_{\mathbf{TriAss}}(L)$ and an explicit PBW basis over every field (and over any commutative ring for which $L$ is free).
+- Injectivity of the unit map $\eta_L : L \hookrightarrow U_{\mathbf{TriAss}}(L)$ over every field (and over any commutative ring for which $L$ is free), and an explicit PBW basis over every field (and over any commutative ring for which both $L$ and $L/J$ are free).
 - Exact multilinear dimension formula $\dim_{\mathbb{F}} \mathrm{TriLie}(n) = (2^n - 1)(n - 1)!$ for all $n \ge 1$ over every field, with EGF $\ln((1-t)/(1-2t))$.
 - Symmetric left-trialgebra statement via opposite algebras.
 
